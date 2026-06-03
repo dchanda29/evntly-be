@@ -24,6 +24,15 @@ go run ./cmd/api
 
 The API starts on `http://localhost:8080`.
 
+For full localhost and Postman testing, see:
+
+- `docs/LOCAL_TESTING.md`
+- `postman/Evntly.postman_collection.json`
+
+For production planning, see:
+
+- `docs/PRODUCTION_DEPLOYMENT.md`
+
 ## Key Routes
 
 - `GET /health`

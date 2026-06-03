@@ -7,13 +7,13 @@ import (
 )
 
 type Config struct {
-	Port            string
-	AppEnv          string
-	MongoURI        string
-	MongoDatabase   string
-	JWTSecret       string
-	FrontendURL     string
-	AIProvider      string
+	Port          string
+	AppEnv        string
+	MongoURI      string
+	MongoDatabase string
+	JWTSecret     string
+	FrontendURL   string
+	AIProvider    string
 }
 
 func Load() Config {
